@@ -1,0 +1,71 @@
+# --- Secrets and credentials: the ones that actually matter ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+appsettings.Development.json
+local.settings.json
+azure.json
+*.publishsettings
+
+# --- Azure / cloud CLI state ---
+.azure/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.bicep/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Data: nothing real, ever. Fixtures must be synthetic and explicitly allowlisted ---
+data/
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite3
+!labs/**/fixtures/*.csv
+
+# --- Model / eval outputs ---
+outputs/
+runs/
+mlruns/
+*.ckpt
+*.safetensors
+
+# --- Editor / OS ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Scratch ---
+scratch/
+tmp/
+*.local.md
