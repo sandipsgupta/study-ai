@@ -14,7 +14,7 @@
 
 | # | Credential | Cost | Format | Target | Status | Evidence |
 |---|---|---|---|---|---|---|
-| 0a | Microsoft Applied Skills: Secure AI solutions in the cloud (APL5009) | $0 | Interactive lab, unproctored, on-demand | 2026-08-09 | ⬜ Not started | _link when earned_ |
+| 0a | Microsoft Applied Skills: Secure AI solutions in the cloud (APL5009) | $0 | Interactive lab, unproctored, on-demand | 2026-08-09 | ⬜ Not started | Module 3 badge earned 2026-08-09 |
 | 0b | NVIDIA-Certified Associate: Generative AI and LLMs (NCA-GENL) | ~$125 | 50–60 Q / 60 min, online proctored, closed book | 2026-08-09 | ⬜ Not started | _link when earned_ |
 | 1 | Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103) | $165 | 40–60 Q / 120 min, Pearson VUE | 2026-09-19 | ⬜ Not started | _link when earned_ |
 | 2a | Claude Certified Architect — Foundations (CCAR-F) | $125 | 120 min, Pearson VUE | TBD | 🔒 Blocked (external) | — |
@@ -63,7 +63,7 @@ Read the three supporting modules (~2 hrs):
 
 - [ ] *Protect AI workloads with Microsoft Defender for Cloud*
 - [ ] *Configure and manage guardrails in Microsoft Foundry*
-- [ ] *Secure Microsoft Foundry environments*
+- [x] *Secure Microsoft Foundry environments*
 
 Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matters:
 
@@ -78,16 +78,26 @@ Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matt
 - [ ] Validate content filters (test that a blocked term is actually blocked)
 
 **Group 3 — Foundry environment**
-- [ ] Manage users and roles in Microsoft Foundry
-- [ ] Set up a connected resource in Microsoft Foundry
+- [x] Manage users and roles in Microsoft Foundry
+- [x] Set up a connected resource in Microsoft Foundry
 - [ ] Configure diagnostic settings for Microsoft Foundry
 
 - [ ] Write down the click-path for all nine in `notes/apl5009-runbook.md`
+
+> **Environment note:** Foundry resource landed in auto-generated resource group
+> `rg-sandip.sengupta-0369` (quick-start flow) rather than the planned
+> `rg-apl5009-prep` — functionally equivalent, name mismatch only, no action needed.
 
 > 💸 **Cost warning:** Defender for Cloud workload protection plans are paid and bill per
 > resource. If rehearsing in a personal subscription, note what you enable and **turn it
 > off Sunday after the lab.** Set a budget alert first.
 - [ ] **Decision gate (Sat evening):** if the dry run went clean and there's energy left → register for NCA-GENL and check Sunday slot availability on **NVIDIA Certiverse** (note: it is no longer on Pearson VUE — old registrations are void). If the dry run was rough → skip 0b, no guilt, it's a Phase 3 backup.
+
+### Module quiz scores
+
+| Module | Score | Date |
+|---|---|---|
+| Secure Microsoft Foundry environments | 100% (all correct) | 2026-08-09 |
 
 ### Sunday — attempt day (2–4 hrs)
 
