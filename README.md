@@ -54,16 +54,39 @@ lockout. That is the single reason prep and attempt are on different days below.
 
 ### Saturday — prep only, lab stays closed (4–5 hrs)
 
-- [ ] Work the Microsoft Learn path: *Protect Microsoft Foundry solutions by using Microsoft Defender for Cloud*
-- [ ] Read the official APL-5009 study guide end to end, list every task verb it names
-- [ ] Dry run in own Azure subscription (this is the part that matters):
-  - [ ] Stand up a Microsoft Foundry hub + project
-  - [ ] Enable the Defender for Cloud **AI Workloads** plan
-  - [ ] Turn on Defender CSPM for AI services, review the recommendations surfaced
-  - [ ] Configure a content-safety guardrail on a deployed model
-  - [ ] Attach an Entra managed identity to the Foundry resource; remove any key-based auth
-  - [ ] Restrict network access (private endpoint or firewall rule) on one connected resource
-- [ ] Write down the click-path for each of the six items above in `notes/apl5009-runbook.md`
+**Official scope (from the APL-5009 study guide, updated 2026-02-18) — nine tasks, three
+modules. Anything outside this list is out of scope. Notably *not* measured: managed
+identity, private endpoints, network isolation. Those belong to the SC-5009
+instructor-led course, which adds Entra coverage beyond the assessment.**
+
+Read the three supporting modules (~2 hrs):
+
+- [ ] *Protect AI workloads with Microsoft Defender for Cloud*
+- [ ] *Configure and manage guardrails in Microsoft Foundry*
+- [ ] *Secure Microsoft Foundry environments*
+
+Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matters:
+
+**Group 1 — Defender for Cloud**
+- [ ] Configure Defender CSPM for AI services
+- [ ] Configure cloud workload protection plans for an AI solution
+- [ ] Implement security policies for AI services
+
+**Group 2 — Foundry guardrails**
+- [ ] Configure content filters
+- [ ] Create blocklists to prevent specific items
+- [ ] Validate content filters (test that a blocked term is actually blocked)
+
+**Group 3 — Foundry environment**
+- [ ] Manage users and roles in Microsoft Foundry
+- [ ] Set up a connected resource in Microsoft Foundry
+- [ ] Configure diagnostic settings for Microsoft Foundry
+
+- [ ] Write down the click-path for all nine in `notes/apl5009-runbook.md`
+
+> 💸 **Cost warning:** Defender for Cloud workload protection plans are paid and bill per
+> resource. If rehearsing in a personal subscription, note what you enable and **turn it
+> off Sunday after the lab.** Set a budget alert first.
 - [ ] **Decision gate (Sat evening):** if the dry run went clean and there's energy left → register for NCA-GENL and check Sunday slot availability on **NVIDIA Certiverse** (note: it is no longer on Pearson VUE — old registrations are void). If the dry run was rough → skip 0b, no guilt, it's a Phase 3 backup.
 
 ### Sunday — attempt day (2–4 hrs)
