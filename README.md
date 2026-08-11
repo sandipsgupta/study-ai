@@ -14,7 +14,7 @@
 
 | # | Credential | Cost | Format | Target | Status | Evidence |
 |---|---|---|---|---|---|---|
-| 0a | Microsoft Applied Skills: Secure AI solutions in the cloud (APL5009) | $0 | Interactive lab, unproctored, on-demand | 2026-08-09 | ⬜ Not started | Module 3 badge earned 2026-08-09 |
+| 0a | Microsoft Applied Skills: Secure AI solutions in the cloud (APL5009) | $0 | Interactive lab, unproctored, on-demand | 2026-08-09 | ⬜ Not started | All 3 module badges earned 2026-08-09/10; graded lab not yet attempted |
 | 0b | NVIDIA-Certified Associate: Generative AI and LLMs (NCA-GENL) | ~$125 | 50–60 Q / 60 min, online proctored, closed book | 2026-08-09 | ⬜ Not started | _link when earned_ |
 | 1 | Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103) | $165 | 40–60 Q / 120 min, Pearson VUE | 2026-09-19 | ⬜ Not started | _link when earned_ |
 | 2a | Claude Certified Architect — Foundations (CCAR-F) | $125 | 120 min, Pearson VUE | TBD | 🔒 Blocked (external) | — |
@@ -61,8 +61,8 @@ instructor-led course, which adds Entra coverage beyond the assessment.**
 
 Read the three supporting modules (~2 hrs):
 
-- [ ] *Protect AI workloads with Microsoft Defender for Cloud*
-- [ ] *Configure and manage guardrails in Microsoft Foundry*
+- [x] *Protect AI workloads with Microsoft Defender for Cloud*
+- [x] *Configure and manage guardrails in Microsoft Foundry*
 - [x] *Secure Microsoft Foundry environments*
 
 Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matters:
@@ -98,6 +98,12 @@ Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matt
 | Module | Score | Date |
 |---|---|---|
 | Secure Microsoft Foundry environments | 100% (all correct) | 2026-08-09 |
+| Configure and manage guardrails in Microsoft Foundry | Passed | 2026-08-09 |
+| Protect AI workloads with Microsoft Defender for Cloud | Passed | 2026-08-10 |
+
+> All three module badges earned — reading phase complete. Microsoft Learn XP/levels
+> are cosmetic gamification and carry no weight toward the APL5009 credential; only
+> the graded lab does.
 
 ### Sunday — attempt day (2–4 hrs)
 
@@ -111,6 +117,9 @@ Dry run each of the nine measured tasks (~2–3 hrs). This is the part that matt
 ### Definition of done for Phase 0
 
 At least one shareable credential URL pasted into the status board before Monday 08:00.
+
+**Reading: complete. Hands-on dry run: see notes/apl5009-lab-explore.md — the
+nine-task coverage map there is the actual readiness gate, not module completion.**
 
 ---
 
