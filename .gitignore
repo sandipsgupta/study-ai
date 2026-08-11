@@ -47,6 +47,7 @@ data/
 *.parquet
 *.db
 *.sqlite3
+*.pdf
 !labs/**/fixtures/*.csv
 
 # --- Model / eval outputs ---
