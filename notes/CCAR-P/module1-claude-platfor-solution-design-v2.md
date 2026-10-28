@@ -374,9 +374,6 @@ These four patterns aren't mutually exclusive. Most production workflows combine
 
 Walk through these five factors in sequence. For each one, ask whether the factor rules out any of the three patterns – Augmented LLM, Workflows, Agent. The first factor that rules out a pattern is the deciding one. The table below shows what each pattern costs you on each factor, so you can see exactly where the tradeoffs land.
 
-
-### A framework for choosing the right pattern: five factors in sequence
-
 ### A framework for choosing the right pattern: five factors in sequence
 
 | Factor | The question to answer | Augmented LLM | Workflow | Agent |
