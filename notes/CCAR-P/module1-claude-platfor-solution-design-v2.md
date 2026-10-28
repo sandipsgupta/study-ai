@@ -377,13 +377,17 @@ Walk through these five factors in sequence. For each one, ask whether the facto
 
 ### A framework for choosing the right pattern: five factors in sequence
 
+### A framework for choosing the right pattern: five factors in sequence
+
 | Factor | The question to answer | Augmented LLM | Workflow | Agent |
 | :--- | :--- | :--- | :--- | :--- |
-| **Predictability** | Can you enumerate the steps in advance? | Low: single bounded task. | Low: you wrote the path. | High: trajectory is unpredictable by design. |
+| **Predictability** (High = less predictable) | Can you enumerate the steps in advance? | Low: single bounded task. | Low: you wrote the path. | High: trajectory is unpredictable by design. |
 | **Error cost** | What does a wrong answer cost? | Medium: exposes you to the model's output distribution. | Low: deterministic guards sit between steps. | High: exposes you to the full output distribution across multiple turns. |
 | **Observability** | Can your operations team see what happened and reconstruct it? | Medium: a single call is easy to log but opaque inside. | Low: steps log as code does, with standard tooling. | High: the trajectory reads like a transcript; most current observability tooling isn't built to alert on this. |
-| **Latency budget** | What is the user-visible deadline? | Low: fastest in standard configurations, though extended thinking or retrieval [source cell continues beyond its visible boundary]. | Medium: predictable but additive in duration. | High: runtime is open-ended; budget for the worst case, not the median. |
-| **Cost** | What's the per-request token cost at your [source cell continues beyond its visible boundary]? | Low: fewest tokens per request. | Medium: scales with step count. | High: iterative reasoning, multi-turn tool use, retries, and growing context can materially increase token usage and [source cell continues beyond its visible boundary]. |
+| **Latency budget** | What is the user-visible deadline? | Low: fastest in standard configurations, though extended thinking or retrieval can add latency. | Medium: predictable but additive in duration. | High: runtime is open-ended; budget for the worst case, not the median. |
+| **Cost** | What's the per-request token cost at your volume? | Low: fewest tokens per request. | Medium: scales with step count. | High: iterative reasoning, multi-turn tool use, retries, and growing context can materially increase token usage and cost at volume. |
+
+**How to read this table:** every cell shows how much of that problem the pattern puts on you, so Low is the lighter burden and High is the heavier one. Read the rows in order. Predictability is the gate: if you can enumerate the steps, you don't need an agent. Pick the lowest-autonomy pattern that meets the requirement.
 
 *The values “Low / Medium / High” follow the original PDF table. They describe the stated cost or exposure, not a new ranking supplied here.*
 
