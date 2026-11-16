@@ -399,8 +399,6 @@ The table below extends that analysis from entry point selection to full integra
 
 **Constraint-to-integration matrix**
 
-**Constraint-to-integration matrix**
-
 | Constraint | Where it runs (Route) | How it connects (Integration pattern) | Who it trusts (Identity) | What it handles (Data handling) | What it logs (Observability) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Attorney-client privilege* | The API runs behind the firm's own application, through a firm-approved gateway that logs every request. | The gateway sits between the user and Claude. It holds the API key, enforces who can access what, and produces an audit log the firm owns. | Users log in through SSO. User identity and permissions are assigned by the server and cannot be claimed by the user. | All privileged content flows through the gateway, which serves as the official record. | Every request and response is logged at the gateway and retained according to firm policy. |
