@@ -18,7 +18,7 @@
 | 0b | NVIDIA-Certified Associate: Generative AI and LLMs (NCA-GENL) | ~$125 | 50–60 Q / 60 min, online proctored, closed book | 2026-08-09 | ⬜ Not started | _link when earned_ |
 | 1 | Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103) | $165 | 40–60 Q / 120 min, Pearson VUE | 2026-09-19 | ⬜ Not started | _link when earned_ |
 | 2a | Claude Certified Architect — Foundations (CCAR-F) | $125 | 120 min, Pearson VUE | TBD | 🔒 Blocked (external) | — |
-| 2b | Claude Certified Architect — Professional (CCAR-P) | $175 | 120 min, Pearson VUE | TBD | 🔒 Blocked (external) | — |
+| 2b | Claude Certified Architect — Professional (CCAR-P) | $175 | 120 min, Pearson VUE | Done |  (external) | — |
 | 3a | Databricks Certified Generative AI Engineer Associate | $200 | 45 Q / 90 min, online proctored | Deferred | ⏸ Parked | — |
 | 3b | IAPP AIGP (AI Governance Professional) | $649–799 | 100 Q / 180 min | Deferred | ⏸ Parked — funded ask | — |
 
