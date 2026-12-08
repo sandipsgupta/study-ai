@@ -35,9 +35,9 @@ of Phase 2 that isn't blocked.
 | Course | Source | Status |
 |---|---|---|
 | Introduction to MCP | Anthropic Academy (Skilljar) | ✅ Complete |
-| Advanced MCP | Anthropic Academy (Skilljar) | 🟨 In progress |
-| Claude Code in Action | Anthropic Academy | ⬜ Not started |
-| Building with the Claude API | Anthropic Academy | ⬜ Not started |
+| Advanced MCP | Anthropic Academy (Skilljar) | ✅ Complete |
+| Claude Code in Action | Anthropic Academy | ✅ Complete |
+| Building with the Claude API | Anthropic Academy | ✅ Complete |
 
 **How this gets used:** as a capability claim backed by a shipped artifact, not as a
 credential line. See the supporting narrative line in *Resume lines* below.
